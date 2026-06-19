@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# IDEs & System files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Build files
+dist/
+.output/
+.nuxt/
+.nitro/
+.cache/
+build/
+out/
